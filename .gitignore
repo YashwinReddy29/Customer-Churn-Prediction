@@ -12,6 +12,10 @@ venv/
 mlruns/
 logs/
 
+# Trained models (too large for GitHub)
+models/*.pkl
+models/*.joblib
+
 # OS
 .DS_Store
 
