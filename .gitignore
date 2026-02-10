@@ -12,9 +12,12 @@ venv/
 mlruns/
 logs/
 
-# Trained models (too large for GitHub)
+# Trained models (reproducible via training)
 models/*.pkl
 models/*.joblib
+
+# MLflow artifacts
+mlruns/
 
 # OS
 .DS_Store
