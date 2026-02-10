@@ -1,0 +1,18 @@
+data:
+  target_column: Churn
+  drop_columns:
+    - customerID
+
+preprocessing:
+  scale_numeric: true
+  handle_imbalance: true
+
+models:
+  - logistic_regression
+  - random_forest
+  - xgboost
+
+training:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
