@@ -19,6 +19,9 @@ models/*.joblib
 # MLflow artifacts
 mlruns/
 
+# Large ML models
+models/*.pkl
+
 # OS
 .DS_Store
 
